@@ -14,12 +14,6 @@ AB". Funktionaliteten är samlad under olika underrubriker beroende på vilken d
 -   [Price](#price)
 -   [Parking](#parking)
 
-## Important
-
-Notera att du MÅSTE vara autentiserad med ett GitHub-konto för att få ta del av API:t.
-Alla requests som görs utan en autentisering kommer annars att returnera svaret
-'status(500) "You don't have permission to be here"'
-
 ## USERS
 
 En användare har följande attribut:
